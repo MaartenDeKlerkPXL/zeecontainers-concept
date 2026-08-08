@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configurator — Zeecontainers kopen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav-mark">Zeecontainers<em>kopen.</em></a>
+  <div class="nav-links">
+    <a href="index.html#aanbod">Containers</a>
+    <a href="configurator.html">Configurator</a>
+    <a href="index.html#maatwerk">Maatwerk</a>
+    <a href="index.html#vestigingen">Vestigingen</a>
+    <a href="index.html#contact">Contact</a>
+  </div>
+  <div class="nav-right">
+    <div class="lang" role="group" aria-label="Taal">
+      <button aria-pressed="true">NL</button>
+      <button aria-pressed="false">DE</button>
+      <button aria-pressed="false">EN</button>
+    </div>
+    <a href="index.html" class="btn btn-line">Terug</a>
+  </div>
+</nav>
+
+<div class="cfg">
+  <aside class="cfg-panel">
+    <p class="eyebrow">Configurator</p>
+    <h1 class="cfg-title">Stel uw<br>container samen</h1>
+
+    <div class="field">
+      <div class="field-label">Formaat <b id="v-preset">20 ft</b></div>
+      <div class="seg seg-3" id="preset">
+        <button data-len="6.06"  aria-pressed="true">20 ft</button>
+        <button data-len="12.19" aria-pressed="false">40 ft</button>
+        <button data-len="13.72" aria-pressed="false">45 ft</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="len">Lengte <b id="v-len">6,06 m</b></label>
+      <input type="range" id="len" min="2" max="13.72" step="0.01" value="6.06">
+    </div>
+
+    <div class="field">
+      <label class="field-label" for="wid">Breedte <b id="v-wid">2,44 m</b></label>
+      <input type="range" id="wid" min="1.5" max="4" step="0.01" value="2.44">
+    </div>
+
+    <div class="field">
+      <div class="field-label">Type <b id="v-type">Standaard</b></div>
+      <div class="seg" id="type">
+        <button data-type="standaard" aria-pressed="true">Standaard</button>
+        <button data-type="isolatie"  aria-pressed="false">Geïsoleerd</button>
+        <button data-type="reefer"    aria-pressed="false">Koelcontainer</button>
+        <button data-type="opentop"   aria-pressed="false">Open Top</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label">Staat <b id="v-staat">Nieuw</b></div>
+      <div class="seg" id="staat">
+        <button data-staat="nieuw"  aria-pressed="true">Nieuw (one-trip)</button>
+        <button data-staat="tweede" aria-pressed="false">Tweedehands</button>
+      </div>
+    </div>
+
+    <div class="field">
+      <div class="field-label">Opties</div>
+      <label class="check">
+        <input type="checkbox" id="opt-hc">
+        <span class="box"></span>
+        <span class="txt">High Cube <small>+30 cm hoogte → 2,89 m</small></span>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="opt-custom">
+        <span class="box"></span>
+        <span class="txt">Custom / maatwerk <small>Achterzijde open — deuren, ramen en indeling in overleg</small></span>
+      </label>
+      <label class="check">
+        <input type="checkbox" id="opt-vent">
+        <span class="box"></span>
+        <span class="txt">Ventilatieroosters <small>Tegen condensvorming</small></span>
+      </label>
+    </div>
+
+    <div class="specs">
+      <dl>
+        <dt>Buitenmaat L × B × H</dt><dd id="s-outer">6,06 × 2,44 × 2,59 m</dd>
+        <dt>Vloeroppervlak</dt><dd id="s-area">14,8 m²</dd>
+        <dt>Inhoud</dt><dd id="s-vol">33,2 m³</dd>
+        <dt>Leeggewicht (ind.)</dt><dd id="s-weight">2.250 kg</dd>
+      </dl>
+      <div class="price">
+        <span class="lbl">Richtprijs vanaf</span>
+        <span class="amt" id="s-price">€ 2.450</span>
+      </div>
+      <p class="disclaimer">
+        Indicatief en exclusief btw en transport. Definitieve prijs volgt na
+        beschikbaarheidscheck in het depot.
+      </p>
+      <a href="index.html#contact" class="btn" style="width:100%; justify-content:space-between">
+        Offerte met deze configuratie<span class="btn-arrow"></span>
+      </a>
+      <p class="disclaimer" id="custom-note" hidden style="margin-top:14px; color:var(--rust)">
+        Maatwerk gekozen — de achterzijde staat bewust open. Ramen, deuren,
+        isolatie en indeling bepalen we samen in een vrijblijvend gesprek.
+      </p>
+    </div>
+  </aside>
+
+  <div class="cfg-stage">
+    <span class="stage-badge">Live 3D — concept</span>
+    <canvas id="cfg-canvas"></canvas>
+    <span class="stage-hint">sleep om te draaien · scroll om te zoomen</span>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="configurator.js"></script>
+</body>
+</html>
