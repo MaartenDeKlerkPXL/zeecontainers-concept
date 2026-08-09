@@ -1,5 +1,5 @@
 /* ================================================================
-   BCT — light mode token system
+   BCT, light mode token system
    steel-paper base · corten rust accent · port-signage blue
    NO rounded corners anywhere: containers are rectangles.
    ================================================================ */
@@ -37,7 +37,7 @@ body{
 a{ color: inherit; }
 img{ display:block; max-width:100%; }
 
-/* every corner is square — freight, not app */
+/* every corner is square, freight, not app */
 button, input, select, a, div, section{ border-radius: 0; }
 
 /* ---------------- Nav ---------------- */
@@ -170,7 +170,7 @@ h2.section-title{
 }
 .hero-actions{ display:flex; flex-wrap:wrap; gap: 12px; margin-bottom: 40px; }
 
-/* ISO container marking — authentic freight detail */
+/* ISO container marking, authentic freight detail */
 .marking{
   font-family: var(--font-mono);
   font-size: 11px; letter-spacing: 0.14em;
@@ -375,7 +375,7 @@ footer{
     var(--paper-2);
 }
 .ph-fallback::after{
-  content: "FOTO — te vervangen";
+  content: "FOTO NOG TE VERVANGEN";
   position: absolute; left: 50%; top: 50%;
   transform: translate(-50%,-50%);
   font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .14em;
@@ -506,7 +506,7 @@ input[type=range]:focus-visible{ outline: 2px solid var(--beacon); outline-offse
 }
 
 /* ================================================================
-   SHOWCASE — six types side by side, opening left to right on scroll
+   SHOWCASE, six types side by side, opening left to right on scroll
    ================================================================ */
 .showcase{ position: relative; margin-bottom: clamp(90px, 11vw, 150px); }
 .showcase-pin{
@@ -519,7 +519,7 @@ input[type=range]:focus-visible{ outline: 2px solid var(--beacon); outline-offse
   border-bottom: 1px solid var(--line);
   background: var(--paper-2);
 }
-/* the tiles live in a band well inside the viewport — not a full screen of panel */
+/* the tiles live in a band well inside the viewport, not a full screen of panel */
 .sc-row{
   display: flex; width: 100%;
   height: clamp(320px, 44vh, 440px);
@@ -609,7 +609,7 @@ input[type=range]:focus-visible{ outline: 2px solid var(--beacon); outline-offse
   text-transform: uppercase; margin: 0 0 10px;
 }
 .sc-detail p{ font-size: 14px; line-height: 1.55; color: var(--ink-2); margin: 0 0 16px; }
-/* vier specs op één rij — scheelt hoogte nu de tegel lager is */
+/* vier specs op één rij, scheelt hoogte nu de tegel lager is */
 .sc-specs{
   display: grid; grid-template-columns: repeat(4, 1fr);
   gap: 1px; background: var(--line);
@@ -634,7 +634,7 @@ input[type=range]:focus-visible{ outline: 2px solid var(--beacon); outline-offse
   color: var(--ink-dim); pointer-events: none;
 }
 
-/* stacked on small screens — no horizontal accordion */
+/* stacked on small screens, no horizontal accordion */
 @media (max-width: 940px){
   .showcase-pin{ height: auto; padding: 0; display: block; }
   .sc-row{ flex-direction: column; height: auto; gap: 0; }
@@ -653,7 +653,7 @@ input[type=range]:focus-visible{ outline: 2px solid var(--beacon); outline-offse
    CONTACT PAGE
    ================================================================ */
 .contact-wrap{ padding: calc(var(--nav-h) + 60px) var(--pad-x) 0; }
-/* contact als sectie onderaan de home — lucht tussen de slotzin en het formulier */
+/* contact als sectie onderaan de home, lucht tussen de slotzin en het formulier */
 .contact-inline{ padding-top: clamp(90px, 11vw, 150px); }
 .contact-head{ max-width: 680px; margin-bottom: 54px; }
 .contact-grid{
@@ -724,7 +724,7 @@ input[type=range]:focus-visible{ outline: 2px solid var(--beacon); outline-offse
   .form-row.two{ grid-template-columns: 1fr; }
 }
 
-/* brand mark — two words, second in accent */
+/* brand mark, two words, second in accent */
 .nav-mark{ font-size: clamp(14px, 1.5vw, 18px); text-transform: uppercase; letter-spacing: -0.02em; gap: 5px; }
 .nav-mark em{ color: var(--rust); }
 @media (max-width: 620px){ .nav-mark em{ display: none; } }

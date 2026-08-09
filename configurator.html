@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Configurator — Zeecontainers kopen</title>
+<title>Configurator · Zeecontainers kopen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -67,7 +67,7 @@
     <div class="field">
       <div class="field-label">Staat <b id="v-staat">Nieuw</b></div>
       <div class="seg" id="staat">
-        <button data-staat="nieuw"  aria-pressed="true">Nieuw (one-trip)</button>
+        <button data-staat="nieuw"  aria-pressed="true">Nieuw one-trip</button>
         <button data-staat="tweede" aria-pressed="false">Tweedehands</button>
       </div>
     </div>
@@ -82,7 +82,7 @@
       <label class="check">
         <input type="checkbox" id="opt-custom">
         <span class="box"></span>
-        <span class="txt">Custom / maatwerk <small>Achterzijde open — deuren, ramen en indeling in overleg</small></span>
+        <span class="txt">Custom / maatwerk <small>Achterzijde open, deuren en ramen in overleg</small></span>
       </label>
       <label class="check">
         <input type="checkbox" id="opt-vent">
@@ -96,28 +96,28 @@
         <dt>Buitenmaat L × B × H</dt><dd id="s-outer">6,06 × 2,44 × 2,59 m</dd>
         <dt>Vloeroppervlak</dt><dd id="s-area">14,8 m²</dd>
         <dt>Inhoud</dt><dd id="s-vol">33,2 m³</dd>
-        <dt>Leeggewicht (ind.)</dt><dd id="s-weight">2.250 kg</dd>
+        <dt>Leeggewicht indicatief</dt><dd id="s-weight">2.250 kg</dd>
       </dl>
       <div class="price">
         <span class="lbl">Richtprijs vanaf</span>
         <span class="amt" id="s-price">€ 2.450</span>
       </div>
       <p class="disclaimer">
-        Indicatief en exclusief btw en transport. Definitieve prijs volgt na
-        beschikbaarheidscheck in het depot.
+        Dit is een richtprijs, zonder btw en transport. De definitieve prijs
+        volgt zodra we de beschikbaarheid in het depot hebben nagekeken.
       </p>
       <a href="index.html#contact" class="btn" style="width:100%; justify-content:space-between">
         Offerte met deze configuratie<span class="btn-arrow"></span>
       </a>
       <p class="disclaimer" id="custom-note" hidden style="margin-top:14px; color:var(--rust)">
-        Maatwerk gekozen — de achterzijde staat bewust open. Ramen, deuren,
-        isolatie en indeling bepalen we samen in een vrijblijvend gesprek.
+        U heeft maatwerk gekozen, dus de achterzijde staat bewust open. Ramen,
+        deuren, isolatie en indeling bepalen we samen in een vrijblijvend gesprek.
       </p>
     </div>
   </aside>
 
   <div class="cfg-stage">
-    <span class="stage-badge">Live 3D — concept</span>
+    <span class="stage-badge">Live 3D · concept</span>
     <canvas id="cfg-canvas"></canvas>
     <span class="stage-hint">sleep om te draaien · scroll om te zoomen</span>
   </div>

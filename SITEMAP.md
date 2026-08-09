@@ -1,6 +1,6 @@
-# Zeecontainers kopen — Sitemap (NL / DE / EN)
+# Zeecontainers kopen, Sitemap (NL / DE / EN)
 
-URL-structuur: `/{lang}/{pagina}` — bv. `/nl/containers/reefer`, `/de/container/reefer`, `/en/containers/reefer`
+URL-structuur: `/{lang}/{pagina}`, bv. `/nl/containers/reefer`, `/de/container/reefer`, `/en/containers/reefer`
 
 ---
 
@@ -58,7 +58,7 @@ SEO-motor. Artikelen zoals:
 - Nieuw vs. tweedehands
 - Transport en plaatsing: waar moet je op letten
 
-## 9. Contact — sectie onderaan de home `#contact`  ✅ gebouwd
+## 9. Contact, sectie onderaan de home `#contact`  ✅ gebouwd
 Formulier (type, plaats van levering, gebruiksdoel) · directe telefoon/e-mail ·
 openingstijden · bedrijfsgegevens.
 Los te trekken naar een eigen `/contact` zodra dat voor SEO nodig blijkt.

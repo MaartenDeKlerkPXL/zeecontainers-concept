@@ -1,5 +1,5 @@
 /* ================================================================
-   BCT — 3D container configurator
+   BCT, 3D container configurator
    Scene units are METERS (1 unit = 1 m), model sits on y = 0.
 
    NOTE ON THE .glb
@@ -128,7 +128,7 @@
     const geo = new THREE.ExtrudeGeometry(shape, { depth: panelHeight, bevelEnabled: false, curveSegments: 1 });
     /* rotateX(-90) maps the extrusion axis (+Z, 0..panelHeight) onto +Y,
        so the panel already sits at y = 0..panelHeight. Do NOT translate
-       it up again — that was floating every wall one storey high. */
+       it up again, that was floating every wall one storey high. */
     geo.rotateX(-Math.PI / 2);
     return geo;
   }
@@ -212,7 +212,7 @@
                     reads "this is where your own design goes"
        ---------------------------------------------------------------- */
     if (state.custom) {
-      /* just the frame around the opening — no door leaves, and no plate
+      /* just the frame around the opening, no door leaves, and no plate
          behind it either: you look straight through into the container. */
       box(0.08, wallH, 0.08, matFrame, [L / 2 - 0.04, SILL + wallH / 2, -W / 2 + 0.05]);
       box(0.08, wallH, 0.08, matFrame, [L / 2 - 0.04, SILL + wallH / 2,  W / 2 - 0.05]);
@@ -458,7 +458,7 @@
     btns.forEach((b, i) => b.setAttribute('aria-pressed', String(i === idx)));
   }
 
-  /* language control — visual only in this concept */
+  /* language control, visual only in this concept */
   document.querySelectorAll('.lang button').forEach((b) => {
     b.addEventListener('click', () => {
       document.querySelectorAll('.lang button').forEach((x) => x.setAttribute('aria-pressed', 'false'));
@@ -486,13 +486,13 @@
   loop();
 
   /* ================================================================
-     SWAP-POINT — when container_base.glb exists
+     SWAP-POINT, when container_base.glb exists
      ----------------------------------------------------------------
      1. Add the loader script (it is not part of three.min.js):
         <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
      2. Replace buildContainer() with the version below. It measures
         the model's own bounding box, normalises it to 1×1×1, then
-        scales to the configured metres and drops it onto y = 0 —
+        scales to the configured metres and drops it onto y = 0 ,
         so the option logic above stays exactly as it is.
 
      let baseModel = null;

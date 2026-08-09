@@ -1,5 +1,5 @@
 /* ================================================================
-   BCT — homepage
+   BCT, homepage
    Hero: one container -> yard grid -> size comparison -> back
    Pure SVG + GSAP ScrollTrigger (the 3D lives in the configurator)
    ================================================================ */
@@ -187,7 +187,7 @@
 
 
   /* ================================================================
-     SHOWCASE — six panels side by side. Scrolling opens them one at a
+     SHOWCASE, six panels side by side. Scrolling opens them one at a
      time, left to right. The whole panel is a link that carries the
      right type straight into the configurator.
      ================================================================ */
@@ -213,7 +213,7 @@
       counter.textContent = String(i + 1).padStart(2, '0');
     }
 
-    /* hovering opens it too — clicking anywhere goes to the configurator */
+    /* hovering opens it too, clicking anywhere goes to the configurator */
     scPanels.forEach((p, i) => p.addEventListener('mouseenter', () => open(i)));
 
     const mq = window.matchMedia('(max-width: 940px)');
@@ -250,7 +250,7 @@
 
   /* ================================================================
      Photos.
-     - assets/        eigen depotfoto's — uitsluitend voor de zes
+     - assets/        eigen depotfoto's, uitsluitend voor de zes
                       containertypes in de showcase.
      - assets/stock/  stockfoto's (Unsplash) voor de omliggende
                       secties, zie assets/stock/CREDITS.md.
